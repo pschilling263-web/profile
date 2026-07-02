@@ -18,4 +18,4 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=pschilling263&show_icons=true&locale=en" alt="pschilling263" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=peternjogu34&" alt="peternjogu34" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pschilling263&" alt="pschilling263" /></p>
